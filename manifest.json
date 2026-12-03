@@ -1,0 +1,2 @@
+{"name":"Calcolatori farmaci MEU","short_name":"Farmaci MEU","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#e9eaec","theme_color":"#e9eaec","lang":"it",
+"icons":[{"src":"icon-192.png","sizes":"192x192","type":"image/png"},{"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}]}
