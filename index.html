@@ -287,8 +287,8 @@ function ind(d,i,j){
  const sel=i.c?(conc[key]??i.c[0][0]):null;
  let out;
  if(i.inf){
-  const mlh=v.map(k=>k*w*60/sel);
-  out=`<div class="dose">${rng(v[0],v[1],'mcg/kg/min')}</div><div class="vol">${rng(mlh[0],mlh[1],'mL/h')}</div>`;
+  const kk=s.k,mlh=kk.map(k=>k*w*60/sel);
+  out=`<div class="dose">${rng(kk[0],kk[1],'mcg/kg/min')}</div><div class="vol">${rng(mlh[0],mlh[1],'mL/h')}</div>`;
  }else{
   out=`<div class="dose">${rng(v[0],v[1],i.u)}</div>`;
   if(sel)out+=`<div class="vol">${rng(v[0]/sel,v[1]!=null?v[1]/sel:null,'mL')}</div>`;
